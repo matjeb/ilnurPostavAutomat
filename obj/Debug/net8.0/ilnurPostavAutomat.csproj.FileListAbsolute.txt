@@ -1,0 +1,14 @@
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\bin\Debug\net8.0\ilnurPostavAutomat.exe
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\bin\Debug\net8.0\ilnurPostavAutomat.deps.json
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\bin\Debug\net8.0\ilnurPostavAutomat.runtimeconfig.json
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\bin\Debug\net8.0\ilnurPostavAutomat.dll
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\bin\Debug\net8.0\ilnurPostavAutomat.pdb
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.AssemblyInfoInputs.cache
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.AssemblyInfo.cs
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.csproj.CoreCompileInputs.cache
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.dll
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\refint\ilnurPostavAutomat.dll
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.pdb
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ilnurPostavAutomat.genruntimeconfig.cache
+C:\Users\artem\source\repos\ilnurPostavAutomat\ilnurPostavAutomat\obj\Debug\net8.0\ref\ilnurPostavAutomat.dll
